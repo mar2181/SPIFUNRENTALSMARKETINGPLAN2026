@@ -1,0 +1,320 @@
+.dashboard {
+    padding: var(--space-2xl);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Header Widget */
+.dashboard-header {
+    margin-bottom: var(--space-2xl);
+}
+
+.header-widget {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: var(--space-2xl);
+    padding: var(--space-2xl);
+    background: var(--deep-midnight);
+    color: white;
+    border-radius: var(--radius-xl);
+}
+
+.header-date {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.date-day {
+    font-size: 1.125rem;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.date-number {
+    font-size: 5rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+.date-alert {
+    display: flex;
+    gap: var(--space-md);
+    align-items: flex-start;
+    margin-top: var(--space-md);
+    padding: var(--space-md);
+    background: rgba(239, 68, 68, 0.2);
+    border-left: 3px solid #ef4444;
+    border-radius: var(--radius-sm);
+}
+
+.alert-icon {
+    color: var(--growth-green);
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.alert-title {
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.alert-subtitle {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.header-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 var(--space-xl);
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header-calendar {
+    min-width: 280px;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--space-md);
+    font-weight: 600;
+    font-size: 0.875rem;
+    opacity: 0.9;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+.calendar-day-header {
+    text-align: center;
+    font-size: 0.75rem;
+    opacity: 0.6;
+    padding: var(--space-xs);
+}
+
+.calendar-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.calendar-day:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.calendar-day.today {
+    background: var(--royal-blue);
+    font-weight: 700;
+}
+
+.calendar-day.has-event {
+    background: var(--growth-green);
+    font-weight: 600;
+}
+
+/* Financial Summary Cards */
+.dashboard-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-lg);
+    margin-bottom: var(--space-2xl);
+}
+
+/* Transaction Table */
+.dashboard-transactions {
+    background: var(--surface);
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+}
+
+.transactions-header-row {
+    margin-bottom: var(--space-xl);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.transactions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.transactions-header h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+.category-filters {
+    display: flex;
+    gap: var(--space-sm);
+    overflow-x: auto;
+    padding-bottom: var(--space-xs);
+    scrollbar-width: none;
+}
+
+.category-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.automate-toggle {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.automate-toggle input[type="checkbox"] {
+    width: 44px;
+    height: 24px;
+    cursor: pointer;
+    accent-color: var(--growth-green);
+}
+
+.transactions-table {
+    margin-bottom: var(--space-xl);
+}
+
+.table-header,
+.table-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr 1.2fr 0.3fr;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    align-items: center;
+}
+
+.table-header {
+    border-bottom: 2px solid var(--border);
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.table-row {
+    border-bottom: 1px solid var(--border);
+    transition: background 0.2s;
+}
+
+.table-row:hover {
+    background: var(--background);
+}
+
+.table-col.company {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.company-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    background: var(--background);
+}
+
+.company-name {
+    font-weight: 600;
+}
+
+.table-col.amount {
+    font-weight: 700;
+}
+
+.badge-completed {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.badge-processing {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge-queued {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.btn-menu {
+    background: transparent;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: var(--space-sm);
+    border-radius: var(--radius-sm);
+    transition: all 0.2s;
+}
+
+.btn-menu:hover {
+    background: var(--background);
+    color: var(--text-primary);
+}
+
+.empty-state {
+    padding: var(--space-2xl);
+    text-align: center;
+    color: var(--text-secondary);
+    font-style: italic;
+    border: 2px dashed var(--border);
+    border-radius: var(--radius-md);
+    margin: var(--space-lg);
+}
+
+.btn-sm {
+    padding: var(--space-xs) var(--space-md);
+    font-size: 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .header-widget {
+        grid-template-columns: 1fr;
+    }
+
+    .header-center {
+        border: none;
+        padding: var(--space-lg) 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .table-header,
+    .table-row {
+        grid-template-columns: 2fr 1fr 1fr 0.3fr;
+    }
+
+    .table-col:nth-child(4),
+    .table-col:nth-child(5) {
+        display: none;
+    }
+}

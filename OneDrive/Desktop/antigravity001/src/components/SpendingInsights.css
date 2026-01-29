@@ -1,0 +1,97 @@
+.spending-insights {
+    margin-bottom: var(--space-2xl);
+}
+
+.insights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--space-lg);
+}
+
+.insight-card {
+    padding: var(--space-xl);
+    border-radius: var(--radius-xl);
+    background: var(--deep-midnight);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+.insight-card .card-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+}
+
+.header-icon {
+    font-size: 1.25rem;
+    color: var(--growth-green);
+}
+
+.insight-card h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.chart-container {
+    flex: 1;
+    min-height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Smart Tips Section */
+.smart-tips {
+    background: linear-gradient(135deg, var(--deep-midnight) 0%, #1e293b 100%);
+}
+
+.tip-icon {
+    color: #fbbf24;
+}
+
+.tips-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.tip-item {
+    display: flex;
+    gap: var(--space-md);
+    align-items: flex-start;
+}
+
+.tip-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--growth-green);
+    margin-top: 6px;
+    flex-shrink: 0;
+}
+
+.tip-dot.gold {
+    background: #fbbf24;
+}
+
+.tip-dot.danger {
+    background: #ef4444;
+}
+
+.tip-item p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    .insights-grid {
+        grid-template-columns: 1fr;
+    }
+}

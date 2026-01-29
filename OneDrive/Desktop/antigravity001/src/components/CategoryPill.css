@@ -1,0 +1,42 @@
+.category-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-xs) var(--space-md);
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: var(--background);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.category-pill:hover {
+    background: var(--border);
+    transform: translateY(-1px);
+}
+
+.category-pill.active {
+    background: var(--deep-midnight);
+    color: white;
+    border-color: var(--deep-midnight);
+}
+
+.category-pill.income {
+    border-left: 3px solid var(--growth-green);
+}
+
+.category-pill.expense {
+    border-left: 3px solid var(--royal-blue);
+}
+
+.category-pill.warning {
+    border-left: 3px solid #f59e0b;
+}
+
+.pill-icon {
+    font-size: 1rem;
+}

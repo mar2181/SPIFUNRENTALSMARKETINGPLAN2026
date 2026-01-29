@@ -1,0 +1,42 @@
+.drill-sergeant-toast {
+    border-radius: var(--radius-lg) !important;
+    padding: 1rem !important;
+    font-family: var(--font-family) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: var(--shadow-xl) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0.25rem !important;
+}
+
+.toast-expense {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%) !important;
+    color: white !important;
+}
+
+.toast-income {
+    background: linear-gradient(135deg, #16a34a 0%, #14532d 100%) !important;
+    color: white !important;
+}
+
+.toast-warning {
+    background: linear-gradient(135deg, #eab308 0%, #854d0e 100%) !important;
+    color: white !important;
+}
+
+.toast-recurring {
+    background: linear-gradient(135deg, #3b82f6 0%, #1e3a8a 100%) !important;
+    color: white !important;
+}
+
+.drill-sergeant-toast [data-title] {
+    font-weight: 800 !important;
+    font-size: 0.9rem !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+}
+
+.drill-sergeant-toast [data-description] {
+    font-size: 0.8rem !important;
+    opacity: 0.9 !important;
+}

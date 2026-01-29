@@ -1,0 +1,134 @@
+.goal-tracker {
+    margin-bottom: var(--space-2xl);
+    padding: var(--space-xl);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.goals-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-xl);
+}
+
+.goals-header .title-group {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.goals-header h3 {
+    margin: 0;
+}
+
+.goal-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    margin-bottom: var(--space-2xl);
+    padding: var(--space-lg);
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-lg);
+}
+
+.goal-form input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+}
+
+.goals-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: var(--space-xl);
+}
+
+.no-goals {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.4);
+    padding: var(--space-2xl) 0;
+}
+
+.goal-item {
+    padding: var(--space-lg);
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.2s;
+}
+
+.goal-item:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.goal-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--space-md);
+}
+
+.goal-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.goal-name {
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.goal-amount {
+    font-size: 0.85rem;
+    color: var(--liquid-silver);
+}
+
+.btn-delete {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.btn-delete:hover {
+    color: #ef4444;
+}
+
+.progress-container {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 4px;
+    position: relative;
+    margin-bottom: var(--space-sm);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.5s ease-out;
+}
+
+.completed-icon {
+    position: absolute;
+    right: 4px;
+    color: var(--growth-green);
+    font-size: 0.75rem;
+}
+
+.goal-deadline {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 640px) {
+    .goals-list {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,111 @@
+.budget-shield {
+    padding: var(--space-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+    min-width: 260px;
+}
+
+.shield-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.shield-icon-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-shield-icon {
+    font-size: 2.5rem;
+    opacity: 0.9;
+}
+
+.status-mini-icon {
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    background: var(--surface);
+    border-radius: var(--radius-full);
+    padding: 2px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shield-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.shield-status {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text-primary);
+}
+
+.shield-subtitle {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.shield-progress-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.progress-bar-bg {
+    height: 8px;
+    background: var(--background);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.progress-bar-fill {
+    height: 100%;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes shieldPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(239, 68, 68, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+    }
+}
+
+.shield-pulse {
+    animation: shieldPulse 2s infinite;
+}
+
+.budget-shield.critical {
+    border-color: #ef4444;
+}
+
+.budget-shield.warning {
+    border-color: #f59e0b;
+}
+
+.budget-shield.active {
+    border-color: var(--growth-green);
+}

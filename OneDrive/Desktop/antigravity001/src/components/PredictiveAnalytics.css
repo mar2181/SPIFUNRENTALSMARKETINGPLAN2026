@@ -1,0 +1,121 @@
+.predictive-analytics {
+    margin-bottom: var(--space-2xl);
+}
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-xl);
+}
+
+.analytics-card {
+    padding: var(--space-xl);
+    background: var(--deep-midnight);
+    border-radius: var(--radius-xl);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    width: 100%;
+    margin-bottom: var(--space-lg);
+    color: var(--liquid-silver);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.score-ring {
+    width: 120px;
+    height: 120px;
+    margin: var(--space-lg) 0;
+}
+
+.circular-chart {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.circle-bg {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.05);
+    stroke-width: 3.8;
+}
+
+.circle {
+    fill: none;
+    stroke-width: 2.8;
+    stroke-linecap: round;
+    transition: stroke-dasharray 0.3s ease;
+}
+
+.percentage {
+    fill: white;
+    font-size: 0.5rem;
+    text-anchor: middle;
+    font-weight: 700;
+}
+
+.health-status {
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-top: var(--space-md);
+}
+
+.forecast-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.stat-item label {
+    font-size: 0.8rem;
+    color: var(--liquid-silver);
+}
+
+.stat-item span {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.text-error {
+    color: #ef4444;
+}
+
+.text-green {
+    color: var(--growth-green);
+}
+
+.shield-recommendation {
+    margin-top: var(--space-xl);
+    padding: var(--space-md);
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: var(--radius-md);
+    display: flex;
+    gap: var(--space-md);
+    align-items: flex-start;
+}
+
+.shield-recommendation p {
+    font-size: 0.85rem;
+    margin: 0;
+    color: var(--liquid-silver);
+    line-height: 1.4;
+}
+
+.shield-recommendation svg {
+    color: var(--growth-green);
+    margin-top: 2px;
+}
