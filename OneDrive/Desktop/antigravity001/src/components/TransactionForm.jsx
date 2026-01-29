@@ -3,7 +3,7 @@ import { FaTimes, FaPlus, FaCamera, FaSpinner, FaMicrophone, FaFilePdf, FaPaste 
 import { getCategories, saveCategories, getRecurringTransactions, saveRecurringTransactions } from '../utils/storage';
 import { processReceipt } from '../utils/ocr';
 import { startVoiceRecognition } from '../utils/voice';
-import { processStatementFile, parseStatementText } from '../utils/pdf';
+import { processStatementFile, parseIngestionText } from '../utils/ingestion';
 import { motion, AnimatePresence } from 'framer-motion';
 import './TransactionForm.css';
 
@@ -24,7 +24,7 @@ const TransactionForm = ({ isOpen, onClose, onAdd }) => {
     const recognitionRef = React.useRef(null);
 
     const [formData, setFormData] = useState({
-        company: '',
+        merchant: '',
         logo: '💼',
         billing: 'Today',
         amount: '',
@@ -46,7 +46,7 @@ const TransactionForm = ({ isOpen, onClose, onAdd }) => {
             const result = await processReceipt(file);
             setFormData(prev => ({
                 ...prev,
-                company: result.company,
+                merchant: result.company, // result from OCR utility might still use .company
                 amount: result.amount.toString(),
                 category: result.category,
                 type: 'expense' // Receipts are usually expenses
@@ -79,7 +79,7 @@ const TransactionForm = ({ isOpen, onClose, onAdd }) => {
                 setTranscript(result.transcript);
                 setFormData(prev => ({
                     ...prev,
-                    company: result.company,
+                    merchant: result.company,
                     amount: result.amount > 0 ? result.amount.toString() : prev.amount,
                     category: result.category
                 }));
@@ -128,7 +128,7 @@ const TransactionForm = ({ isOpen, onClose, onAdd }) => {
     const handleQuickPaste = () => {
         if (!quickPasteText.trim()) return;
 
-        const transactions = parseStatementText(quickPasteText);
+        const transactions = parseIngestionText(quickPasteText);
 
         if (transactions.length > 0) {
             transactions.forEach(t => {
@@ -152,7 +152,7 @@ const TransactionForm = ({ isOpen, onClose, onAdd }) => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
-        if (!formData.company || !formData.amount) return;
+        if (!formData.merchant || !formData.amount) return;
 
         // Ensure Salary is always logged as income for safety
         const finalType = formData.category === 'Salary' ? 'income' : formData.type;
@@ -182,7 +182,7 @@ const TransactionForm = ({ isOpen, onClose, onAdd }) => {
 
         // Reset form and close
         setFormData({
-            company: '',
+            merchant: '',
             logo: '💼',
             billing: 'Today',
             amount: '',
@@ -354,11 +354,11 @@ const TransactionForm = ({ isOpen, onClose, onAdd }) => {
                                 </div>
                             )}
                             <div className="form-group">
-                                <label>Company / Source</label>
+                                <label>Merchant / Source</label>
                                 <input
                                     type="text"
-                                    name="company"
-                                    value={formData.company}
+                                    name="merchant"
+                                    value={formData.merchant}
                                     onChange={handleChange}
                                     placeholder="e.g. Netflix, Rent, Salary"
                                     required

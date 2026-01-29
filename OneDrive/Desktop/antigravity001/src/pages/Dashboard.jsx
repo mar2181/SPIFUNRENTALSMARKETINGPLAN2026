@@ -43,7 +43,6 @@ const Dashboard = () => {
 
                 setTransactions(txs.map(t => ({
                     ...t,
-                    company: t.merchant, // map DB field to UI field
                     amount: parseFloat(t.amount)
                 })));
 
@@ -98,14 +97,14 @@ const Dashboard = () => {
 
     const handleAddTransaction = (newTransaction) => {
         setTransactions(prev => [newTransaction, ...prev]);
-        notifyDrillSergeant(newTransaction.type, `${newTransaction.company}: $${newTransaction.amount}`);
+        notifyDrillSergeant(newTransaction.type, `${newTransaction.merchant}: $${newTransaction.amount}`);
     };
 
     const deleteTransaction = (id) => {
         const deleted = transactions.find(t => t.id === id);
         setTransactions(prev => prev.filter(t => t.id !== id));
         if (deleted) {
-            notifyDrillSergeant('warning', `DELETED ${deleted.company}. COVERING YOUR TRACKS?`);
+            notifyDrillSergeant('warning', `DELETED ${deleted.merchant}. COVERING YOUR TRACKS?`);
         }
     };
 
