@@ -1,0 +1,39 @@
+{
+  "stream": "C",
+  "name": "Content Engine",
+  "tasks": [5, 6],
+  "agent_type": "general-purpose",
+  "priority": "HIGH",
+  "duration": "2 weeks",
+  "deliverables": [
+    "12-month content calendar (365 days)",
+    "50 Instagram Reel scripts (bilingual)",
+    "100 social media captions (50 EN, 50 ES)",
+    "30 Canva templates",
+    "8 email sequences (30+ templates)",
+    "3 lead magnets (health guides)"
+  ],
+  "mcp_tools": [
+    "social_media_scheduler",
+    "canva_api",
+    "email_marketing_platform",
+    "content_calendar_tool",
+    "video_script_generator",
+    "image_generation"
+  ],
+  "skills_needed": [
+    "social_media_marketing",
+    "copywriting",
+    "email_marketing",
+    "content_strategy",
+    "video_scriptwriting",
+    "bilingual_copywriting"
+  ],
+  "budget": "$300 (tools) + $2,500 (agent time)",
+  "success_metrics": [
+    "365 days of content scheduled",
+    "50 video scripts produced",
+    "8 email sequences built",
+    "100+ social posts ready"
+  ]
+}

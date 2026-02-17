@@ -1,0 +1,35 @@
+{
+  "stream": "A",
+  "name": "Research & Intelligence",
+  "tasks": [1, 2, 11],
+  "agent_type": "Explore",
+  "priority": "CRITICAL",
+  "duration": "2 weeks",
+  "deliverables": [
+    "Competitive landscape map (30+ competitors)",
+    "12 patient personas (24 pages total)",
+    "MarTech stack evaluation (15 tools)",
+    "Market opportunity analysis"
+  ],
+  "mcp_tools": [
+    "google_maps_search",
+    "web_scraper",
+    "competitor-ads-extractor",
+    "reddit-scraper",
+    "facebook-group-analyzer",
+    "sentiment-analysis-tool"
+  ],
+  "skills_needed": [
+    "competitive_intelligence",
+    "market_research",
+    "persona_development",
+    "data_analysis",
+    "survey_research"
+  ],
+  "budget": "$500 (tools) + $2,000 (agent time)",
+  "success_metrics": [
+    "30+ competitor profiles completed",
+    "12 personas with research validation",
+    "Top 100 keywords identified"
+  ]
+}

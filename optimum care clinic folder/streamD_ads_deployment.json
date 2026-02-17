@@ -1,0 +1,39 @@
+{
+  "stream": "D",
+  "name": "Paid Acquisition",
+  "tasks": [7, 8],
+  "agent_type": "general-purpose",
+  "priority": "CRITICAL",
+  "duration": "1 week",
+  "deliverables": [
+    "Google Ads: 6 campaigns (50+ ad variations)",
+    "Facebook/Instagram: 3-stage funnel (30 creatives)",
+    "Audience targeting matrix (6 segments)",
+    "Keyword master list (500+ terms)",
+    "Landing page copy (10 pages)",
+    "Conversion tracking setup"
+  ],
+  "mcp_tools": [
+    "google_ads_editor",
+    "facebook_ads_manager",
+    "keyword_research_tool",
+    "competitor_ad_intelligence",
+    "landing_page_builder",
+    "conversion_tracking"
+  ],
+  "skills_needed": [
+    "google_ads",
+    "facebook_ads",
+    "conversion_optimization",
+    "copywriting",
+    "audience_targeting",
+    "analytics"
+  ],
+  "budget": "$6,000 (ad spend Month 1) + $2,000 (agent time)",
+  "success_metrics": [
+    "Campaigns live within 48 hours",
+    "CTR >5% on Google Ads",
+    "CPA <$50 on Facebook",
+    "3+ patients/day from ads"
+  ]
+}

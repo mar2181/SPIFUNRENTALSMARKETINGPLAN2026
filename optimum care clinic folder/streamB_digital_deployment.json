@@ -1,0 +1,39 @@
+{
+  "stream": "B",
+  "name": "Digital Foundation",
+  "tasks": [3, 4],
+  "agent_type": "general-purpose",
+  "priority": "CRITICAL",
+  "duration": "2 weeks",
+  "deliverables": [
+    "Brand Guidelines PDF (20 pages)",
+    "Google Business Profile optimization",
+    "75+ local citations built",
+    "15 bilingual articles (5 pillar + 10 supporting)",
+    "Schema markup implementation",
+    "Website wireframes and content"
+  ],
+  "mcp_tools": [
+    "google_my_business_api",
+    "schema_markup_generator",
+    "local_citation_tool",
+    "seo_audit_tool",
+    "content_management_system",
+    "design_tools"
+  ],
+  "skills_needed": [
+    "local_seo",
+    "brand_design",
+    "technical_seo",
+    "content_writing",
+    "web_development",
+    "ux_design"
+  ],
+  "budget": "$1,500 (design/tools) + $3,000 (agent time)",
+  "success_metrics": [
+    "GBP 100% optimized",
+    "75 citations live",
+    "15 articles published",
+    "Brand guidelines approved"
+  ]
+}

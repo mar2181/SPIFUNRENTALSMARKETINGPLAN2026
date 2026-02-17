@@ -1,0 +1,39 @@
+{
+  "stream": "E",
+  "name": "Operations & Launch",
+  "tasks": [9, 10, 12],
+  "agent_type": "general-purpose",
+  "priority": "HIGH",
+  "duration": "1 week",
+  "deliverables": [
+    "Review generation toolkit (SMS, QR codes, training)",
+    "B2B partnership proposals (4 verticals)",
+    "Community event calendar",
+    "90-day launch Gantt chart",
+    "MarTech integration guide",
+    "Master document compilation (12 deliverables)"
+  ],
+  "mcp_tools": [
+    "review_management_platform",
+    "crm_system",
+    "project_management_tool",
+    "email_automation",
+    "document_assembly",
+    "calendar_scheduling"
+  ],
+  "skills_needed": [
+    "reputation_management",
+    "partnership_development",
+    "project_management",
+    "systems_integration",
+    "event_planning",
+    "document_design"
+  ],
+  "budget": "$400 (tools) + $1,500 (agent time)",
+  "success_metrics": [
+    "Review system operational",
+    "4 partnership proposals ready",
+    "90-day plan approved",
+    "All 12 deliverables compiled"
+  ]
+}
